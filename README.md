@@ -1,2 +1,8 @@
 # CS320
 Project Reflection
+
+To ensure that my code, program, or software is functional and secure, I rely on testing, validation, and secure coding practices throughout development. I use unit tests to confirm that each part of the program works as expected and that invalid inputs are handled correctly. I also review my code for vulnerabilities, use dependency-checking tools when needed, and follow best practices such as input validation, error handling, and avoiding unnecessary exposure of sensitive information. Testing after changes is important because refactoring can accidentally introduce new issues.
+
+I interpret user needs by carefully reviewing the project requirements and identifying what the user expects the program to do. I break those needs into specific features, constraints, and acceptance criteria. For example, if a user needs data to be stored, updated, or deleted, I translate that into service methods and validation rules. I also consider usability by making sure the program behaves predictably and gives meaningful results when users provide valid or invalid input.
+
+When I approach designing software, I first make sure I understand the problem and the goals of the program. Then I plan the structure before writing code, including the main classes, methods, and how data will move through the system. I try to keep the design organized, modular, and easy to maintain so that future changes can be made without rewriting the entire program. Overall, these projects helped me see that good software design is not just about making code work, but also about making it reliable, secure, understandable, and aligned with user needs.
